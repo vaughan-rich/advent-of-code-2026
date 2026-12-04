@@ -36,14 +36,15 @@ notes="notes/day${dd}.md"
 example="inputs/day${dd}.example.txt"
 input="inputs/day${dd}.txt"
 
-# Copies a template to a new file, swapping {{DAY}} for the day number.
+# Copies a template to a new file, swapping __DAY__ for the day number.
+# (__DAY__ is a plain identifier, so format-on-save leaves the template alone.)
 from_template() {
     local template=$1 target=$2
     if [[ -e $target ]]; then
         echo "  exists   $target (left alone)"
     else
         mkdir -p "$(dirname "$target")"
-        sed "s/{{DAY}}/${day}/g" "$template" >"$target"
+        sed "s/__DAY__/${day}/g" "$template" >"$target"
         echo "  created  $target"
     fi
 }

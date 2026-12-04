@@ -1,8 +1,8 @@
-# Day {{DAY}}
+# Day __DAY__
 
-Puzzle: https://adventofcode.com/2026/day/{{DAY}}
+Puzzle: https://adventofcode.com/2026/day/__DAY__
 
-<!-- This repo is public. Don't copy puzzle text or inputs into these notes. -->
+<!-- This file is gitignored, so it stays on your machine. Write freely. -->
 
 ## Stars
 

@@ -33,6 +33,7 @@ Then read `src/bin/dayNN.rs`, any helpers I've added to `src/lib.rs`, and `notes
   - **Idiomatic Rust:** tie each point to my learning list in CLAUDE.md, such as iterators, `Option` and `Result`, `FromStr`, collections and borrowing.
   - **Performance:** only where it matters, quoting the timing you measured.
   - **Readability:** names, structure, and splitting into functions or types.
+  - **Tests:** I work test-first, so say what my tests cover, what they miss, and whether they'd catch a regression if I refactored.
 - For each point, **describe** the change: where, what and why. Don't write it into my code or give me a rewritten function. A tiny snippet *unrelated to the puzzle* is fine to illustrate an idiom.
 - If Clippy flagged anything, explain each lint in a sentence and link it (rust-lang.github.io/rust-clippy).
 

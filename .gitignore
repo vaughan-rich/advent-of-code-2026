@@ -5,6 +5,9 @@
 /inputs/*
 !/inputs/.gitkeep
 
+# Private daily notes (notes/TEMPLATE.md is still tracked)
+/notes/day*.md
+
 # Personal Claude Code settings
 .claude/settings.local.json
 
