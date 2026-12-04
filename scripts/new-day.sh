@@ -14,7 +14,7 @@ YEAR=2026
 
 # Advent of Code asks automated tools to identify themselves in the User-Agent,
 # with a link to the code and a way to contact the author.
-REPO_URL="https://github.com/OWNER/advent-of-code-2026"
+REPO_URL="https://github.com/vaughan-rich/advent-of-code-2026"
 CONTACT="${AOC_CONTACT:-you@example.com}" # set AOC_CONTACT in your shell profile
 USER_AGENT="${REPO_URL} by ${CONTACT}"
 
