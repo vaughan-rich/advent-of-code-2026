@@ -1,0 +1,12 @@
+# Build output
+/target
+
+# Puzzle inputs and examples: Advent of Code asks people not to publish them
+/inputs/*
+!/inputs/.gitkeep
+
+# Personal Claude Code settings
+.claude/settings.local.json
+
+# macOS
+.DS_Store

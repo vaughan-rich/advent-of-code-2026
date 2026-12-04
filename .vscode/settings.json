@@ -1,0 +1,22 @@
+{
+  // No AI in this repo: I write every line myself.
+  // Master switch: hides chat and inline suggestions, and disables the Copilot extensions.
+  "chat.disableAIFeatures": true,
+  // Belt and braces, in case the master switch misses something.
+  "github.copilot.enable": { "*": false },
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "github.copilot.nextEditSuggestions.fixes": false,
+  "github.copilot.renameSuggestions.triggerAutomatically": false,
+  "github.copilot.editor.enableCodeActions": false,
+  "github.copilot.chat.reviewSelection.enabled": false,
+  "chat.agent.enabled": false,
+  // Ghost-text completions from any extension, not just Copilot.
+  "editor.inlineSuggest.enabled": false,
+
+  // Rust
+  "rust-analyzer.check.command": "clippy",
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "editor.formatOnSave": true
+  }
+}
