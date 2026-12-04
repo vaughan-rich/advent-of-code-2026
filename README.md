@@ -38,7 +38,7 @@ One ⭐ per part solved.
 
 - **`/hint [day] [part]`** gives me the next rung of a hint ladder (nudge, category, technique, outline), one rung at a time and never with code.
 - **`/explain [error, concept or file:line]`** explains a Rust error or concept with a tiny unrelated example and a docs link, without fixing my code.
-- **`/review [day]`** runs Clippy, the tests and a timed release run once I have both stars, then gives up to five points of feedback and one refactoring exercise.
+- **`/review [day]`** asks me to paste the puzzle, runs Clippy, the tests and a timed release run once I have both stars, then gives up to five points of feedback and one refactoring exercise.
 - **`/compare [day]`** has Claude solve the puzzle independently once I have both stars, then compare its approach, complexity and idioms with mine.
 - **The `src/` lock:** `.claude/settings.json` stops Claude Code's file-editing tools from touching `src/` or my daily notes. `CLAUDE.md` covers the rest.
 
