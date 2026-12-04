@@ -1,0 +1,13 @@
+[package]
+name = "advent-of-code-2026"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# A short name for the library crate, so each day can write `aoc::read_input`
+# instead of `advent_of_code_2026::read_input`.
+[lib]
+name = "aoc"
+
+# No dependencies on purpose: standard library first.
+[dependencies]
