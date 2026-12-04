@@ -79,6 +79,11 @@ If the `AOC_SESSION` environment variable holds your adventofcode.com session co
 6. Update the Progress table and write up `notes/dayNN.md`.
 7. After both stars, run `/review` and `/compare` and add what I learned to the notes.
 
+### Commit habit
+
+- **One commit per star:** `day03: part 1`, then `day03: part 2`. Update the Progress table in the same commit.
+- **One notes commit after the review:** `day03: notes`.
+
 ## Puzzle inputs
 
 This repo doesn't include puzzle inputs or puzzle text. The creator of Advent of Code [asks people not to publish them](https://adventofcode.com/2026/about), so `inputs/` is gitignored. To run these solutions, use your own input.
